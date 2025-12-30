@@ -2,8 +2,11 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<title>Para o João 💙</title>
+<title>Para o João ❤️</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Fonte gamer -->
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
 
 <style>
 * {
@@ -14,7 +17,7 @@
 
 body {
   margin: 0;
-  background: linear-gradient(#e6f2ff, #ffffff);
+  background: #000000; /* fundo preto geral */
   overflow-x: hidden;
 }
 
@@ -31,20 +34,28 @@ section {
 
 /* ENTRADA */
 #entrada h1 {
-  color: #5fa8ff;
+  color: #ff0000;
   font-size: 2.3em;
   font-weight: bold;
-  background-color: #cce6ff;
   padding: 15px;
   border-radius: 15px;
+  position: relative;
+  font-family: 'Press Start 2P', cursive; /* fonte gamer */
+  animation: gamerGlow 1s infinite alternate;
+}
+
+/* animação estilo gamer */
+@keyframes gamerGlow {
+  0% { text-shadow: 0 0 5px #ff0000, 0 0 10px #ff0000, 0 0 20px #ff0000; }
+  100% { text-shadow: 0 0 15px #ff4d4d, 0 0 25px #ff4d4d, 0 0 40px #ff1a1a; }
 }
 
 #entrada p {
-  color: #4f7fbf;
+  color: #ffffff;
   max-width: 320px;
   margin: 15px auto;
   font-weight: bold;
-  background-color: #cce6ff;
+  background-color: transparent;
   padding: 10px;
   border-radius: 10px;
 }
@@ -53,7 +64,7 @@ button {
   padding: 14px 35px;
   border-radius: 30px;
   border: none;
-  background: #5fa8ff;
+  background: #800000; /* vinho */
   color: white;
   font-size: 1em;
   cursor: pointer;
@@ -66,24 +77,24 @@ button:hover {
 
 /* TEXTO */
 #mensagem p {
-  color: #4f7fbf;
+  color: #ffffff;
   max-width: 600px;
   line-height: 1.7;
   font-size: 1.05em;
   font-weight: bold;
-  background-color: #cce6ff;
+  background-color: #800000; /* vinho */
   padding: 20px;
   border-radius: 15px;
 }
 
 /* FOTOS */
 #fotos {
-  background-color: #cce6ff;
+  background-color: #000000; /* fundo preto */
   padding-bottom: 80px;
 }
 
 #fotos h2 {
-  color: #5fa8ff;
+  color: #ffffff;
   margin-bottom: 20px;
   font-weight: bold;
 }
@@ -103,10 +114,10 @@ button:hover {
   max-width: 220px;
   text-align: center;
   background-color: white;
-  padding: 10px 10px 30px 10px;
-  border-radius: 10px;
-  box-shadow: 0 8px 15px rgba(0,0,0,0.2);
-  transform: rotate(-2deg); /* leve rotação polaroid */
+  padding: 10px 10px 40px 10px;
+  border-radius: 5px;
+  box-shadow: 0 12px 25px rgba(0,0,0,0.3);
+  transform: rotate(-2deg);
 }
 
 .foto:nth-child(2) { transform: rotate(2deg); }
@@ -114,25 +125,26 @@ button:hover {
 
 .foto img {
   width: 100%;
-  border-radius: 5px;
+  border-radius: 3px;
   display: block;
+  margin-bottom: 10px;
 }
 
-/* Grampo de coração azul pulsante */
-@keyframes pulsar {
-  0% { transform: translateX(-50%) scale(1); }
-  50% { transform: translateX(-50%) scale(1.3); }
-  100% { transform: translateX(-50%) scale(1); }
+/* Grampo de coração vermelho pulsante */
+@keyframes pulsarBrilho {
+  0% { transform: translateX(-50%) scale(1); text-shadow: 0 0 2px #ff0000, 0 0 5px #ff1a1a; }
+  50% { transform: translateX(-50%) scale(1.3); text-shadow: 0 0 8px #ff4d4d, 0 0 15px #ff3333; }
+  100% { transform: translateX(-50%) scale(1); text-shadow: 0 0 2px #ff0000, 0 0 5px #ff1a1a; }
 }
 
 .foto::before {
-  content: "💙";
+  content: "❤️";
   position: absolute;
   top: -25px;
   left: 50%;
   transform: translateX(-50%);
   font-size: 2em;
-  animation: pulsar 1s infinite;
+  animation: pulsarBrilho 1s infinite;
 }
 
 /* FRASE FINAL */
@@ -141,28 +153,18 @@ button:hover {
   font-size: 1.3em;
   font-weight: bold;
   color: #ffffff;
-  background-color: #5fa8ff;
-  padding: 15px 20px;
-  border-radius: 15px;
-  overflow: hidden;
-  white-space: nowrap;
-  border-right: 4px solid white; /* cursor */
-  width: auto;
-  display: inline-block;
   text-align: center;
+  background-color: transparent;
 }
 
-/* CORAÇÕES */
+/* CORAÇÕES caindo vermelhos flutuando */
 .heart {
   position: fixed;
-  bottom: -10px;
-  animation: subir linear infinite;
-  opacity: 0.7;
-}
-
-@keyframes subir {
-  from { transform: translateY(0); }
-  to { transform: translateY(-120vh); }
+  top: -50px;
+  opacity: 0.8;
+  color: #ff0000;
+  pointer-events: none;
+  z-index: 9999;
 }
 </style>
 </head>
@@ -174,12 +176,12 @@ button:hover {
   <source src="4u.mp3" type="audio/mpeg">
 </audio>
 
-<!-- 💙 ENTRADA -->
+<!-- 💌 ENTRADA -->
 <section id="entrada">
   <div>
-    <h1>oi amor 💙</h1>
+    <h1>oi amor ❤️</h1>
     <p>preparei algo que possa gostar, não sei, mas saiba que foi com muito amor</p>
-    <button onclick="irMensagem()">Entrar 💙</button>
+    <button onclick="irMensagem()">Entrar ❤️</button>
   </div>
 </section>
 
@@ -217,16 +219,16 @@ button:hover {
 
     <br><br>
     E mais uma vez: eu te amo.  
-    Feliz aniversário 💙
+    Feliz aniversário ❤️
   </p>
 
-  <button onclick="irFotos()">Continuar 💙</button>
+  <button onclick="irFotos()">Continuar ❤️</button>
 </section>
 
 <!-- 📸 FOTOS -->
 <section id="fotos">
   <div>
-    <h2>nosso começo 💙</h2>
+    <h2>nosso começo ❤️</h2>
 
     <div class="foto-container">
       <div class="foto">
@@ -250,7 +252,7 @@ button:hover {
       </div>
     </div>
 
-    <div id="final"></div>
+    <div id="final">E isso meu bem, eu te amo ❤️</div>
 
   </div>
 </section>
@@ -269,35 +271,40 @@ function irFotos() {
   document.getElementById("fotos").scrollIntoView();
 }
 
-/* corações caindo */
+/* corações caindo/flutuando continuamente com tamanhos variados */
 function criarCoracao() {
   const h = document.createElement("div");
   h.className = "heart";
-  h.innerHTML = "💙";
-  h.style.left = Math.random()*100 + "vw";
-  h.style.fontSize = (Math.random()*25 + 15) + "px";
-  h.style.animationDuration = (Math.random()*4 + 6) + "s";
+  h.innerHTML = "❤️";
+
+  h.style.left = Math.random() * 100 + "vw";
+  const tamanho = Math.random() * 20 + 15;
+  h.style.fontSize = tamanho + "px";
+
+  const duracao = Math.random() * 8 + 5; // 5s a 13s
+  const deslocamentoX = (Math.random() - 0.5) * 100; // flutua horizontalmente
+
+  h.style.transform = `translateY(-50px) translateX(0px) rotate(0deg)`;
   document.body.appendChild(h);
-  setTimeout(()=>h.remove(),10000);
-}
-setInterval(criarCoracao,400);
 
-/* animação da frase final */
-const frase = "E isso meu bem, eu te amo 🤍";
-const finalDiv = document.getElementById("final");
-let i = 0;
-
-function escreverFrase() {
-  if(i < frase.length) {
-    finalDiv.textContent += frase[i];
-    i++;
-    setTimeout(escreverFrase, 100);
+  let start = null;
+  function animar(timestamp) {
+    if (!start) start = timestamp;
+    const progress = (timestamp - start) / (duracao * 1000);
+    const y = progress * (window.innerHeight + 100);
+    const x = deslocamentoX * Math.sin(progress * Math.PI * 2);
+    const rot = progress * 360;
+    h.style.transform = `translateY(${y}px) translateX(${x}px) rotate(${rot}deg)`;
+    if (progress < 1) {
+      requestAnimationFrame(animar);
+    } else {
+      h.remove();
+    }
   }
+  requestAnimationFrame(animar);
 }
 
-window.addEventListener("load", () => {
-  setTimeout(escreverFrase, 500);
-});
+setInterval(criarCoracao, 300);
 </script>
 
 </body>
