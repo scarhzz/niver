@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Para o João 💙</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(#e6f2ff, #ffffff);
+  overflow-x: hidden;
+}
+
+/* SEÇÕES */
+section {
+  min-height: 100vh;
+  padding: 40px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+}
+
+/* ENTRADA */
+#entrada h1 {
+  color: #5fa8ff;
+  font-size: 2.3em;
+  font-weight: bold;
+  background-color: #cce6ff;
+  padding: 15px;
+  border-radius: 15px;
+}
+
+#entrada p {
+  color: #4f7fbf;
+  max-width: 320px;
+  margin: 15px auto;
+  font-weight: bold;
+  background-color: #cce6ff;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+button {
+  padding: 14px 35px;
+  border-radius: 30px;
+  border: none;
+  background: #5fa8ff;
+  color: white;
+  font-size: 1em;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+button:hover {
+  transform: scale(1.1);
+}
+
+/* TEXTO */
+#mensagem p {
+  color: #4f7fbf;
+  max-width: 600px;
+  line-height: 1.7;
+  font-size: 1.05em;
+  font-weight: bold;
+  background-color: #cce6ff;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+/* FOTOS */
+#fotos {
+  background-color: #cce6ff;
+  padding-bottom: 80px;
+}
+
+#fotos h2 {
+  color: #5fa8ff;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.foto-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  position: relative;
+  margin-top: 40px;
+}
+
+.foto {
+  position: relative;
+  margin: 20px;
+  max-width: 220px;
+  text-align: center;
+  background-color: white;
+  padding: 10px 10px 30px 10px;
+  border-radius: 10px;
+  box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+  transform: rotate(-2deg); /* leve rotação polaroid */
+}
+
+.foto:nth-child(2) { transform: rotate(2deg); }
+.foto:nth-child(3) { transform: rotate(-1deg); }
+
+.foto img {
+  width: 100%;
+  border-radius: 5px;
+  display: block;
+}
+
+/* Grampo de coração azul pulsante */
+@keyframes pulsar {
+  0% { transform: translateX(-50%) scale(1); }
+  50% { transform: translateX(-50%) scale(1.3); }
+  100% { transform: translateX(-50%) scale(1); }
+}
+
+.foto::before {
+  content: "💙";
+  position: absolute;
+  top: -25px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 2em;
+  animation: pulsar 1s infinite;
+}
+
+/* FRASE FINAL */
+#final {
+  margin-top: 40px;
+  font-size: 1.3em;
+  font-weight: bold;
+  color: #ffffff;
+  background-color: #5fa8ff;
+  padding: 15px 20px;
+  border-radius: 15px;
+  overflow: hidden;
+  white-space: nowrap;
+  border-right: 4px solid white; /* cursor */
+  width: auto;
+  display: inline-block;
+  text-align: center;
+}
+
+/* CORAÇÕES */
+.heart {
+  position: fixed;
+  bottom: -10px;
+  animation: subir linear infinite;
+  opacity: 0.7;
+}
+
+@keyframes subir {
+  from { transform: translateY(0); }
+  to { transform: translateY(-120vh); }
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🎵 MÚSICA -->
+<audio id="musica" loop>
+  <source src="4u.mp3" type="audio/mpeg">
+</audio>
+
+<!-- 💙 ENTRADA -->
+<section id="entrada">
+  <div>
+    <h1>oi amor 💙</h1>
+    <p>preparei algo que possa gostar, não sei, mas saiba que foi com muito amor</p>
+    <button onclick="irMensagem()">Entrar 💙</button>
+  </div>
+</section>
+
+<!-- 💌 TEXTO -->
+<section id="mensagem">
+  <p>
+    João, amor da minha vida…  
+    eu percebi que a cada hora, a cada dia, a cada momento, a cada risada,
+    a cada “eu te amo” nosso, a cada tudo que a gente viveu até agora,
+    me fez perceber o quanto eu sou feliz com você.
+
+    <br><br>
+    Nossas risadas são inesquecíveis. Parece que tudo o que eu faço com você
+    vira uma parte importante de mim. Você me completa, você é como uma parte de mim.
+
+    <br><br>
+    Cada momento nosso em call, em jogos, foi incrível. Saiba que você é uma pessoa maravilhosa.
+    Eu quero que você continue assim, porque eu amo o seu jeito.
+
+    <br><br>
+    Quero que você seja verdadeiro comigo. E por isso eu te dedico um feliz aniversário.
+    Eu te amo, meu amor. Tudo de bom pra você.
+
+    <br><br>
+    Quero te pedir pra esperar o tempo certo de nós dois, que um dia vai dar certo.
+    Tenho fé que Papai do Céu abençoe nosso relacionamento.
+
+    <br><br>
+    Eu te amo mais a cada dia que passa, mesmo que eu não demonstre o suficiente.
+    Saiba que você entrou de um jeito inesperado na minha vida, e eu gostei muito disso.
+
+    <br><br>
+    Foi tudo muito rápido, mas foi tudo muito bom.
+    Que nosso começo seja a sorte de algo lindo.
+
+    <br><br>
+    E mais uma vez: eu te amo.  
+    Feliz aniversário 💙
+  </p>
+
+  <button onclick="irFotos()">Continuar 💙</button>
+</section>
+
+<!-- 📸 FOTOS -->
+<section id="fotos">
+  <div>
+    <h2>nosso começo 💙</h2>
+
+    <div class="foto-container">
+      <div class="foto">
+        <img src="foto1.png">
+        <p>Aqui foi quando eu vi que queria me aproximar mais de você.</p>
+      </div>
+
+      <div class="foto">
+        <img src="foto2.png">
+        <p>Aqui nós dois já estávamos mais próximos e eu só queria passar mais e mais tempo com você.</p>
+      </div>
+
+      <div class="foto">
+        <img src="foto3.png">
+        <p>
+          Assim nós dois estamos evoluindo juntos…  
+          já sabemos o sentimento um do outro, já falamos “eu te amo”  
+          e cada momento agora parece mais fácil.  
+          Te amo.
+        </p>
+      </div>
+    </div>
+
+    <div id="final"></div>
+
+  </div>
+</section>
+
+<script>
+/* música */
+document.addEventListener("click", () => {
+  document.getElementById("musica").play();
+});
+
+/* navegação */
+function irMensagem() {
+  document.getElementById("mensagem").scrollIntoView();
+}
+function irFotos() {
+  document.getElementById("fotos").scrollIntoView();
+}
+
+/* corações caindo */
+function criarCoracao() {
+  const h = document.createElement("div");
+  h.className = "heart";
+  h.innerHTML = "💙";
+  h.style.left = Math.random()*100 + "vw";
+  h.style.fontSize = (Math.random()*25 + 15) + "px";
+  h.style.animationDuration = (Math.random()*4 + 6) + "s";
+  document.body.appendChild(h);
+  setTimeout(()=>h.remove(),10000);
+}
+setInterval(criarCoracao,400);
+
+/* animação da frase final */
+const frase = "E isso meu bem, eu te amo 🤍";
+const finalDiv = document.getElementById("final");
+let i = 0;
+
+function escreverFrase() {
+  if(i < frase.length) {
+    finalDiv.textContent += frase[i];
+    i++;
+    setTimeout(escreverFrase, 100);
+  }
+}
+
+window.addEventListener("load", () => {
+  setTimeout(escreverFrase, 500);
+});
+</script>
+
+</body>
+</html>
